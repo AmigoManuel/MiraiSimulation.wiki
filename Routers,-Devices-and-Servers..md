@@ -1,6 +1,6 @@
 ## Routers
 
-Cada router se encuentra connectado a uno o más routers y un número aleatorio de dispositivos IoT cercanos a el, esto es similar a los dispositivos que se encuentran en el hogar o en una oficina y requieren de un router para conectarse a internet. Un router puede ser vulnerable o seguro.
+Cada router se encuentra conectado a uno o más routers y un número aleatorio de dispositivos IoT cercanos a el, esto es similar a los dispositivos que se encuentran en el hogar o en una oficina y requieren de un router para conectarse a internet. Un router puede ser vulnerable o seguro.
 
 ## Devices
 
