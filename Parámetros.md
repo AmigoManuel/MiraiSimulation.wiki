@@ -1,4 +1,3 @@
-# Parámetros
 Esta es la lista de parámetros disponibles en la simulación.
 * **n_routers:** Este número representa la cantidad de routers en la simulación. 
 * **n_devices:** Este número representa la cantidad de dispositivos IoT en la simulación. 
